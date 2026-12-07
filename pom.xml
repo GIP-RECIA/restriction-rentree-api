@@ -50,7 +50,7 @@
             <dependency>
                 <groupId>ch.qos.logback</groupId>
                 <artifactId>logback-core</artifactId>
-                <version>1.6.6</version>
+                <version>1.6.8</version>
             </dependency>
             <!-- jackson-databind 3.2.x référence JsonApplyView (ajouté dans jackson-annotations 2.22) alors
                  que Spring Boot 4.1.2 épingle encore jackson-annotations 2.21 -> NoClassDefFoundError à la
